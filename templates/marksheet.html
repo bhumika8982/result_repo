@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marksheet</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<div class="marksheet">
+
+    <div class="head">
+        <h2>ABC COLLEGE OF ENGINEERING</h2>
+        <h3>STUDENT MARKSHEET</h3>
+    </div>
+
+    <p><b>Roll No:</b> {{ s.roll }}</p>
+    <p><b>Name:</b> {{ s.name }}</p>
+
+    <table>
+        <tr>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>Subject 1</td>
+            <td>{{ s.sub1 }}</td>
+        </tr>
+        <tr>
+            <td>Subject 2</td>
+            <td>{{ s.sub2 }}</td>
+        </tr>
+        <tr>
+            <td>Subject 3</td>
+            <td>{{ s.sub3 }}</td>
+        </tr>
+        <tr>
+            <th>Total</th>
+            <th>{{ s.total }}</th>
+        </tr>
+        <tr>
+            <th>Percentage</th>
+            <th>{{ s.percentage }}%</th>
+        </tr>
+        <tr>
+            <th>Grade</th>
+            <th>{{ s.grade }}</th>
+        </tr>
+    </table>
+
+    <div class="print">
+        <button onclick="window.print()">Print Marksheet</button>
+    </div>
+
+</div>
+
+</body>
+</html>

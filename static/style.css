@@ -1,0 +1,93 @@
+body{
+    background:#eef2f7;
+    font-family:Arial;
+}
+
+/* ---------- FORM CARD ---------- */
+.card{
+    width:400px;
+    margin:100px auto;
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+input{
+    width:90%;
+    padding:8px;
+    margin:6px 0;
+}
+
+button{
+    background:blue;
+    color:white;
+    padding:8px 15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+a{
+    text-decoration:none;
+    color:green;
+    font-weight:bold;
+}
+
+
+/* ---------- MARKSHEET DESIGN ---------- */
+
+.marksheet{
+    width:650px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border:2px solid black;
+    box-shadow:0 0 12px gray;
+}
+
+.head{
+    text-align:center;
+}
+
+.head h2{
+    margin:5px;
+    color:#003366;
+}
+
+.head h3{
+    margin:5px;
+    color:#444;
+}
+
+.marksheet p{
+    font-size:16px;
+    margin:6px 0;
+}
+
+.marksheet table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+.marksheet th,
+.marksheet td{
+    border:1px solid black;
+    padding:8px;
+    text-align:center;
+}
+
+.marksheet th{
+    background:#dfe6f1;
+}
+
+.print{
+    text-align:center;
+    margin-top:15px;
+}
+
+.print button{
+    background:green;
+}

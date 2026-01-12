@@ -1,0 +1,18 @@
+{% if error %}
+<p style="color:red">{{error}}</p>
+{% endif %}
+
+{% load static %}
+<link rel="stylesheet" href="{% static 'style.css' %}">
+
+<div class="card">
+<form method="POST">
+{% csrf_token %}
+<input name="roll" placeholder="Roll No"><br>
+<input name="name" placeholder="Name"><br>
+<input name="sub1" placeholder="Subject 1"><br>
+<input name="sub2" placeholder="Subject 2"><br>
+<input name="sub3" placeholder="Subject 3"><br>
+<button>Save Result</button>
+</form>
+</div>

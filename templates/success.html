@@ -1,0 +1,10 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'style.css' %}">
+
+<div class="card">
+<h2>Result Saved Successfully 🎉</h2>
+<p><b>Grade:</b> {{grade}}</p>
+
+<a href="/">Add New Result</a><br><br>
+<a href="/marksheet/{{roll}}/">Print Marksheet</a>
+</div>
